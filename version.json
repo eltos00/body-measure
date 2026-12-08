@@ -1,1 +1,1 @@
-{"version":"0.7.0","notes":"背景辨識、階段進度、耗時與取消作業"}
+{"version":"0.7.1","notes":"修正 MediaPipe importScripts 與背景 Worker 相容性"}
